@@ -1,7 +1,7 @@
 # Protocole REST API
 
 ## Standards Obligatoires
- -> yaml
+'''yaml
 openapi: 3.0.0
 info:
   title: GenAI REST API
