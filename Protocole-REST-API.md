@@ -86,5 +86,5 @@ X-RateLimit-Remaining: 95
 X-RateLimit-Reset: 1675200060
 ```
 
-[⬆️ Retour à l'accueil](Home)
+[Retour à l'accueil](Home)
 
