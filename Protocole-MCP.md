@@ -1,16 +1,5 @@
 # Model Context Protocol (MCP)
 
-## 🏗️ Architecture
-
-```mermaid
-graph LR
-    A[Modèle AI] --> B[Client MCP]
-    B --> C[Serveur MCP]
-    C --> D[(Base de Données)]
-    C --> E[📁 Système de Fichiers]
-    C --> F[🌐 APIs Externes]
-```
-
 ## Méthodes JSON-RPC
 
 ### Initialization
