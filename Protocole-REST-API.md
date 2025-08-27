@@ -7,11 +7,12 @@ info:
   title: GenAI REST API
   version: 1.0.0
   description: Standard REST API for GenAI services
+```
 
 ##  Endpoints Standards
 
 ### POST /v1/generate
- -> http
+```http
 POST /v1/generate HTTP/1.1
 Content-Type: application/json
 Authorization: Bearer your_api_key_here
@@ -21,9 +22,10 @@ Authorization: Bearer your_api_key_here
   "model": "gpt-4",
   "max_tokens": 500
 }
+```
 
 ### Réponse Success:
- -> json
+```json
 {
   "id": "gen_123456789",
   "object": "text_completion",
@@ -43,6 +45,7 @@ Authorization: Bearer your_api_key_here
     "total_tokens": 500
   }
 }
+```
 
 ##  Codes HTTP
 
