@@ -1,8 +1,4 @@
-# 📚 Model Context Protocol (MCP)
-
-## 🎯 Overview
-
-MCP permet aux modèles AI d'accéder dynamiquement à des ressources externes via un serveur de context.
+# Model Context Protocol (MCP)
 
 ## 🏗️ Architecture
 
@@ -15,7 +11,7 @@ graph LR
     C --> F[🌐 APIs Externes]
 ```
 
-## 📋 Méthodes JSON-RPC
+## Méthodes JSON-RPC
 
 ### Initialization
 ```json
@@ -61,7 +57,7 @@ graph LR
 }
 ```
 
-## 📁 Types de Resources Supportées
+## Types de Resources Supportées
 
 | Type | URI Pattern | Description |
 |------|-------------|-------------|
@@ -70,7 +66,7 @@ graph LR
 | API | `api://endpoint` | Appels API externes |
 | Memory | `memory://session/data` | Données de session |
 
-## 🔧 Serveur MCP Example
+## Serveur MCP Example
 
 ```python
 class MCPServer:
@@ -94,7 +90,7 @@ class MCPServer:
             return {"content": content}
 ```
 
-## 🚀 Client MCP Example
+## Client MCP Example
 
 ```javascript
 class MCPClient {
