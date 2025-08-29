@@ -28,17 +28,6 @@ pk_[a-zA-Z0-9]{16}   # Public key (frontend)
 rk_[a-zA-Z0-9]{16}   # Restricted key
 ```
 
-### Validation Process
-```mermaid
-graph TD
-    A[Request] --> B{Extract Token}
-    B --> C[Validate Format]
-    C --> D[Check Database]
-    D --> E[Verify Permissions]
-    E --> F[✅ Authorized]
-    E --> G[❌ Unauthorized]
-```
-
 ## Sécurité des Keys
 
 ### Rotation Obligatoire
@@ -104,28 +93,6 @@ def detect_anomalous_behavior(api_key, request):
     if is_suspicious(api_key, request):
         revoke_key(api_key)
         alert_security_team(api_key, request)
-```
-
-## Best Practices
-
-### Pour les Développeurs
-```bash
-# Ne jamais commiter de keys
-echo ".env" >> .gitignore
-echo "*.key" >> .gitignore
-
-# Utiliser des variables d'environnement
-export GENAI_API_KEY="sk_your_key_here"
-```
-
-### Pour les Applications
-```javascript
-// Stockage sécurisé dans le browser
-localStorage.setItem('api_key', 'sk_123456789'); // ❌ Avoid
-sessionStorage.setItem('api_key', 'sk_123456789'); // ✅ Better
-
-// Utiliser des cookies httpOnly pour les JWTs
-document.cookie = "token=eyJ...; HttpOnly; Secure; SameSite=Strict";
 ```
 
 [Retour à l'accueil](Home)
